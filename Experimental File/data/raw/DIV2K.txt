@@ -1,0 +1,1 @@
+Download high-resolution RGB images from the official DIV2K data platform (https://data.vision.ee.ethz.ch/cvl/DIV2K/). Use the first 700 images from the official training set for training and the subsequent 100 images for validation, while reserving the 100 images from the official validation set as an independent final test set.
